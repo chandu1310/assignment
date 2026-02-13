@@ -1,0 +1,13 @@
+# Core dependencies (compatible with Python 3.13)
+tiktoken>=0.5.1
+nltk>=3.8.1
+numpy>=1.24.0
+scikit-learn>=1.3.0
+
+# Optional for advanced features (not required for basic functionality)
+# sentence-transformers>=2.2.2
+# torch>=2.0.1
+# transformers>=4.30.2
+
+# Utilities
+tqdm>=4.65.0

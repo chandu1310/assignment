@@ -1,0 +1,86 @@
+[
+  {
+    "strategy_name": "FixedSizeChunker",
+    "execution_time": 0.18037676811218262,
+    "total_chunks": 7,
+    "total_tokens": 3185,
+    "avg_tokens_per_chunk": 455.0,
+    "min_tokens": 113,
+    "max_tokens": 512,
+    "context_preservation_score": 0.0,
+    "chunks_with_context": 0,
+    "chunks_with_references": 0,
+    "retrieval_accuracy": 100.0,
+    "semantic_coherence": 14.285714285714285,
+    "semantic_query_score": 100.0,
+    "analytical_query_score": 0.0,
+    "hybrid_query_score": 50.0,
+    "additional_stats": {
+      "document_name": "sample_evidence_large",
+      "chunker_config": "FixedSizeChunker(max_size=512, overlap=50)"
+    }
+  },
+  {
+    "strategy_name": "SemanticChunker",
+    "execution_time": 0.0019211769104003906,
+    "total_chunks": 7,
+    "total_tokens": 3131,
+    "avg_tokens_per_chunk": 447.2857142857143,
+    "min_tokens": 106,
+    "max_tokens": 512,
+    "context_preservation_score": 0.0,
+    "chunks_with_context": 0,
+    "chunks_with_references": 0,
+    "retrieval_accuracy": 100.0,
+    "semantic_coherence": 100.0,
+    "semantic_query_score": 100.0,
+    "analytical_query_score": 0.0,
+    "hybrid_query_score": 50.0,
+    "additional_stats": {
+      "document_name": "sample_evidence_large",
+      "chunker_config": "SemanticChunker(max_size=512, overlap=50)"
+    }
+  },
+  {
+    "strategy_name": "HierarchicalChunker",
+    "execution_time": 0.005286216735839844,
+    "total_chunks": 9,
+    "total_tokens": 2978,
+    "avg_tokens_per_chunk": 330.8888888888889,
+    "min_tokens": 102,
+    "max_tokens": 411,
+    "context_preservation_score": 50.0,
+    "chunks_with_context": 9,
+    "chunks_with_references": 2,
+    "retrieval_accuracy": 100.0,
+    "semantic_coherence": 88.88888888888889,
+    "semantic_query_score": 100.0,
+    "analytical_query_score": 50.0,
+    "hybrid_query_score": 50.0,
+    "additional_stats": {
+      "document_name": "sample_evidence_large",
+      "chunker_config": "HierarchicalChunker(max_size=512, overlap=50)"
+    }
+  },
+  {
+    "strategy_name": "SlidingWindowChunker",
+    "execution_time": 0.0012211799621582031,
+    "total_chunks": 7,
+    "total_tokens": 3185,
+    "avg_tokens_per_chunk": 455.0,
+    "min_tokens": 113,
+    "max_tokens": 512,
+    "context_preservation_score": 0.0,
+    "chunks_with_context": 0,
+    "chunks_with_references": 0,
+    "retrieval_accuracy": 100.0,
+    "semantic_coherence": 14.285714285714285,
+    "semantic_query_score": 100.0,
+    "analytical_query_score": 0.0,
+    "hybrid_query_score": 50.0,
+    "additional_stats": {
+      "document_name": "sample_evidence_large",
+      "chunker_config": "SlidingWindowChunker(max_size=512, overlap=50)"
+    }
+  }
+]

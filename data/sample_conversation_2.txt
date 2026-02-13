@@ -1,0 +1,141 @@
+Page 1: Messages between Sarah and Mike
+Extracted from Device: Samsung Galaxy S21, Case #2024-2156
+
+Hi Mike, got a minute?
+
+Sure, what's up Sarah?
+
+Need to discuss the project timeline
+
+Ok, what about it?
+
+I think we need to push the deadline back two weeks. The data analysis is taking longer than expected.
+
+Two weeks? That's a significant delay. What's causing the holdup?
+
+The dataset is much larger than we anticipated. Plus we found some data quality issues that need cleaning.
+
+Can we bring in additional resources?
+
+Maybe. I'll talk to the manager tomorrow and see what we can do.
+
+Sounds good. Keep me posted.
+
+Will do. Thanks for understanding.
+
+Page 15: Messages between Sarah and Jennifer
+Extracted from Device: Samsung Galaxy S21, Case #2024-2156
+
+Hey Jennifer!
+
+Hi Sarah! How are you?
+
+Good! Listen, I need your advice on something
+
+Sure, what is it?
+
+You know that project I mentioned last week with Mike?
+
+Yeah, the data analysis one?
+
+Exactly. We're running into some issues and I'm thinking about asking for more time
+
+How much more time?
+
+Like I told Mike yesterday, probably two weeks
+
+That seems reasonable if the data is complex
+
+Yeah, but I'm worried the client won't be happy
+
+Have you talked to them about it yet?
+
+Not yet. Planning to call them tomorrow
+
+Good idea. Better to be upfront early than miss the deadline later
+
+You're right. Thanks for the advice!
+
+Anytime! Let me know how it goes
+
+Will do!
+
+Page 32: Messages between Mike and David
+Extracted from Device: iPhone 13, Case #2024-2156
+
+David, we might have a problem with the Sarah project
+
+What kind of problem?
+
+Timeline is slipping. She wants two more weeks
+
+Two weeks? That puts us way behind schedule
+
+I know. She says the data is more complex than expected
+
+Do you believe that? Or is she just behind?
+
+Hard to say. The dataset is legitimately large. I've seen it.
+
+Ok. What do you recommend?
+
+Let her take the extra time but maybe add another analyst to help
+
+Good call. Who do you have in mind?
+
+What about Jennifer? She mentioned she has capacity
+
+Jennifer? I thought she was on the Peterson case
+
+That wrapped up last week. She's available now
+
+Perfect. Can you reach out to her?
+
+Already planning to. I'll cc you on the email
+
+Great. Let me know what she says
+
+Will do. And David, remember what Sarah said about the data quality issues?
+
+Yeah, what about them?
+
+We might want to review our data intake process. This isn't the first time this has happened
+
+You're right. Let's schedule a meeting next week to discuss
+
+Sounds good. I'll send out a calendar invite
+
+Thanks Mike. Appreciate you staying on top of this
+
+No problem. That's what I'm here for
+
+Page 54: Messages between Sarah and Mike
+Extracted from Device: Samsung Galaxy S21, Case #2024-2156
+
+Mike, good news!
+
+Yeah? What is it?
+
+I talked to Jennifer and she agreed to help with the data analysis!
+
+That's great! I was actually going to suggest bringing her in
+
+Ha! Great minds think alike
+
+When can she start?
+
+She said tomorrow. She just wrapped up the Peterson case
+
+Perfect timing. That should help us get back on track
+
+Definitely. With her help, we might not even need the full two weeks
+
+Even better. Keep me updated on progress
+
+Will do. And Mike, thanks for being so understanding about this
+
+Of course. We're a team. We figure things out together
+
+Appreciate it. Talk soon!
+
+Talk soon
